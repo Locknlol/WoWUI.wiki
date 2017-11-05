@@ -14,4 +14,5 @@ There are no further instructions or information for this, since it's all basic 
 3) Add everything except Interface/ and WTF/
 4) Add, commit, push to master.
 5) Setup Windows Task Manager (or crontab) to automatically run:
+
 `cmd /c "?:\Location\To\World of Warcraft\UploadUI.sh"`
